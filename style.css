@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    background: #f0f8ff;
+    background-image: url("./9555741.jpg");
+    background-size: cover;
+}
+
+h1{
+    font-size: 40px;
+}
+
+.clickbtn{
+    pad: 20px 10px;
+    font-size: 35px;
+    background-color: rgb(113, 113, 113);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    }
+
+.clickbtn.disabled{
+    background-color: aqua;
+    cursor: not-allowed;
+}
+
+.info{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.startbtn{
+    padding: 20px 40px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: none;
+    color: rgb(17, 23, 148);
+}
